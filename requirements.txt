@@ -1,0 +1,1 @@
+pandas\n numpy\n openpyxl\n matplotlib\n seaborn\n plotly\n nbformat\n
