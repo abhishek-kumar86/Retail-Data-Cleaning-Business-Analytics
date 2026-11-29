@@ -1,6 +1,6 @@
 # Retail Data Cleaning & Business Analytics Platform
 
-**Capstone project | Google Colab | No prediction / No ML model**
+**Capstone project | Google Colab **
 
 ## Problem statement
 Online retail transaction data can contain missing customer identifiers, missing product descriptions, duplicate rows, returns, cancellation invoices, non-positive prices, and unusual values. These issues can distort business reports if they are not identified and handled carefully.
